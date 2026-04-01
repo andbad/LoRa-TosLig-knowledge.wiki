@@ -2,7 +2,7 @@
 Flasher web Meshtastic:
 https://flasher.meshtastic.org/
 
-# Firwmare 
+# Firmware
 Repository Meshtastic: 
 https://github.com/meshtastic/firmware
 
