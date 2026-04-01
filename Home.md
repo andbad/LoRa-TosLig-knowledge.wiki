@@ -1,0 +1,1 @@
+Wiki del gruppo Tos-Lig con risorse hardware e software per la realizzazione di nodi Meshtastic e Meshcore
